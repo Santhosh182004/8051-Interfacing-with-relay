@@ -4,8 +4,8 @@
 
 | Task | Review |
 | --- | --- |
-| [Periodic relay command](periodic-relay-command/README.md) | Source reviewed |
-| [Switch-gated relay pulse](switch-gated-relay-pulse/README.md) | Source reviewed |
-| [Independent relay channels](independent-relay-channels/README.md) | Source reviewed |
+| [8051 interfacing with relay](8051%20interfacing%20with%20relay/README.md) | Source reviewed |
+| [One_Switch__one_relay](One_Switch__one_relay/README.md) | Source reviewed |
+| [Two_Switch_Two_relay](Two_Switch_Two_relay/README.md) | Source reviewed |
 
 Each task includes the original firmware, project settings and a source-level review. Available schematics open in Proteus 8.
